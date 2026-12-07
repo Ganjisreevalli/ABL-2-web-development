@@ -1,5 +1,5 @@
 
-/* GENERAL STYLING */
+
 
 * {
     margin: 0;
@@ -33,7 +33,7 @@ section {
     scroll-margin-top: 90px;
 }
 
-/* NAVIGATION BAR */
+
 
 header {
     position: sticky;
@@ -81,7 +81,7 @@ header {
     color: var(--main-color);
 }
 
-/* HOME SECTION */
+
 
 .home {
     min-height: 90vh;
@@ -228,7 +228,7 @@ header {
     }
 }
 
-/* COMMON SECTION */
+
 
 .section {
     padding: 90px 8%;
@@ -254,7 +254,7 @@ header {
     margin: -25px auto 40px;
 }
 
-/* ABOUT SECTION */
+
 
 .about-container {
     max-width: 1150px;
@@ -299,7 +299,6 @@ header {
     color: var(--main-color);
 }
 
-/* EDUCATION SECTION */
 
 .education-card {
     max-width: 650px;
@@ -342,7 +341,7 @@ header {
     font-size: 13px;
 }
 
-/* SKILLS SECTION */
+
 
 .skills-container {
     max-width: 1100px;
@@ -381,7 +380,7 @@ header {
     font-size: 13px;
 }
 
-/* PROJECTS SECTION */
+
 
 .projects-container {
     max-width: 1150px;
@@ -431,7 +430,7 @@ header {
     font-size: 12px;
 }
 
-/* WORKSHOP SECTION */
+
 
 .workshop-card {
     max-width: 650px;
@@ -472,7 +471,7 @@ header {
     font-size: 13px;
 }
 
-/* ACHIEVEMENTS SECTION */
+
 
 .achievement-container {
     max-width: 1100px;
@@ -509,7 +508,7 @@ header {
     font-size: 14px;
 }
 
-/* HOBBIES SECTION */
+
 
 .hobby-container {
     max-width: 1000px;
@@ -549,7 +548,7 @@ header {
     font-size: 16px;
 }
 
-/* LIFE MOTTO */
+
 
 .motto-card {
     max-width: 800px;
@@ -573,7 +572,7 @@ header {
     color: var(--light-text);
 }
 
-/* CONTACT SECTION */
+
 
 .contact-card {
     max-width: 400px;
@@ -607,7 +606,7 @@ header {
     margin-top: 30px;
 }
 
-/* FOOTER */
+
 
 footer {
     position: relative;
@@ -635,7 +634,7 @@ footer p + p {
     font-size: 22px;
 }
 
-/* TABLET RESPONSIVENESS */
+
 
 @media (max-width: 1000px) {
 
@@ -667,7 +666,7 @@ footer p + p {
     }
 }
 
-/* MOBILE RESPONSIVENESS */
+
 
 @media (max-width: 700px) {
 
@@ -739,7 +738,7 @@ footer p + p {
     }
 }
 
-/* SMALL MOBILE DEVICES */
+
 
 @media (max-width: 380px) {
 
@@ -753,7 +752,7 @@ footer p + p {
     }
 }
 
-/* REDUCED MOTION ACCESSIBILITY */
+
 
 @media (prefers-reduced-motion: reduce) {
     *,
